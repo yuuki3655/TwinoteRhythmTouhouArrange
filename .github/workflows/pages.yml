@@ -1,0 +1,29 @@
+# The web player, published on GitHub Pages at each release. The engine's
+# workflow does the work, and does it only in the repository named here, once
+# that is public.
+#
+# The tag of the engine to build with is in two places: `uses` and `engine_ref`.
+name: Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  web-player:
+    uses: yuuki3655/TwinoteRhythm/.github/workflows/web-player.yml@v1.0.0
+    with:
+      repository: yuuki3655/TwinoteRhythmTouhouArrange
+      expansion: touhou
+      engine_ref: v1.0.0
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

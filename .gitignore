@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# Local files, never committed.
+/local/

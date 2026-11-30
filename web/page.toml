@@ -1,0 +1,22 @@
+# The web player's page (the engine's docs/web-player.md). It must say that this
+# is a Touhou Project fan work, and that the music isn't under the Apache License.
+title = "Twinote Rhythm: Touhou Arrange (東方Project二次創作)"
+heading = "Twinote Rhythm: Touhou Arrange"
+subtitle = "東方Projectの二次創作"
+description = "東方Projectの二次創作です。An unofficial Touhou Project fan work: a Game Boy Color rhythm game. Free, in your browser."
+download = true
+banner = '''
+<span lang="ja">東方Projectの二次創作です。</span>
+This is an unofficial Touhou Project fan work, free of charge.
+It has no connection to <span lang="ja">上海アリス幻樂団</span> (Team Shanghai Alice).
+'''
+notice = '''
+<span lang="ja">原作: 東方Project © 上海アリス幻樂団</span>.
+The Touhou Project music arranged in it was composed by ZUN and is
+<b>not under the Apache License</b>: it may be used only as the
+<a href="https://touhou-project.news/guideline/">Touhou Project fan work guideline</a>
+allows. Only our own part, and the engine, are under the
+<a href="LICENSE.txt">Apache License 2.0</a>
+(<a href="touhou-LICENSE.txt">what is under which terms</a>).
+'''
+files = { "touhou-LICENSE.txt" = "LICENSE.md" }
